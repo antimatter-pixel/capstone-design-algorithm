@@ -1,0 +1,190 @@
+{
+  "points": [
+    {
+      "point_id": 0,
+      "x": 50.0,
+      "y": 50.0,
+      "name": "Central Logistics Depot",
+      "address": "0 Depot Ave"
+    },
+    {
+      "point_id": 1,
+      "x": 62.55,
+      "y": 7.25,
+      "name": "Customer Point 1",
+      "address": "Location #1, City Zone 2"
+    },
+    {
+      "point_id": 2,
+      "x": 29.75,
+      "y": 25.09,
+      "name": "Customer Point 2",
+      "address": "Location #2, City Zone 3"
+    },
+    {
+      "point_id": 3,
+      "x": 71.28,
+      "y": 65.9,
+      "name": "Customer Point 3",
+      "address": "Location #3, City Zone 4"
+    },
+    {
+      "point_id": 4,
+      "x": 85.3,
+      "y": 12.82,
+      "name": "Customer Point 4",
+      "address": "Location #4, City Zone 1"
+    },
+    {
+      "point_id": 5,
+      "x": 42.97,
+      "y": 7.68,
+      "name": "Customer Point 5",
+      "address": "Location #5, City Zone 2"
+    }
+  ],
+  "edges": [
+    {
+      "u": 0,
+      "v": 3,
+      "weight": 33.24
+    },
+    {
+      "u": 0,
+      "v": 2,
+      "weight": 40.2
+    },
+    {
+      "u": 0,
+      "v": 5,
+      "weight": 45.33
+    },
+    {
+      "u": 0,
+      "v": 1,
+      "weight": 49.24
+    },
+    {
+      "u": 0,
+      "v": 4,
+      "weight": 58.15
+    },
+    {
+      "u": 1,
+      "v": 5,
+      "weight": 21.02
+    },
+    {
+      "u": 1,
+      "v": 4,
+      "weight": 25.5
+    },
+    {
+      "u": 1,
+      "v": 2,
+      "weight": 39.27
+    },
+    {
+      "u": 2,
+      "v": 5,
+      "weight": 23.48
+    },
+    {
+      "u": 2,
+      "v": 3,
+      "weight": 66.09
+    },
+    {
+      "u": 3,
+      "v": 4,
+      "weight": 67.23
+    },
+    {
+      "u": 4,
+      "v": 5,
+      "weight": 53.81
+    }
+  ],
+  "parcels": [
+    {
+      "pid": 1,
+      "dest": 5,
+      "weight": 6,
+      "priority": 1,
+      "deadline": 6,
+      "customer": "SmallClient_1"
+    },
+    {
+      "pid": 2,
+      "dest": 4,
+      "weight": 10,
+      "priority": 2,
+      "deadline": 4,
+      "customer": "SmallClient_2"
+    },
+    {
+      "pid": 3,
+      "dest": 1,
+      "weight": 10,
+      "priority": 5,
+      "deadline": 6,
+      "customer": "SmallClient_3"
+    },
+    {
+      "pid": 4,
+      "dest": 5,
+      "weight": 16,
+      "priority": 6,
+      "deadline": 5,
+      "customer": "SmallClient_4"
+    },
+    {
+      "pid": 5,
+      "dest": 2,
+      "weight": 13,
+      "priority": 2,
+      "deadline": 1,
+      "customer": "SmallClient_5"
+    },
+    {
+      "pid": 6,
+      "dest": 2,
+      "weight": 14,
+      "priority": 5,
+      "deadline": 1,
+      "customer": "SmallClient_6"
+    },
+    {
+      "pid": 7,
+      "dest": 2,
+      "weight": 15,
+      "priority": 2,
+      "deadline": 4,
+      "customer": "SmallClient_7"
+    },
+    {
+      "pid": 8,
+      "dest": 3,
+      "weight": 9,
+      "priority": 6,
+      "deadline": 2,
+      "customer": "SmallClient_8"
+    },
+    {
+      "pid": 9,
+      "dest": 3,
+      "weight": 7,
+      "priority": 4,
+      "deadline": 6,
+      "customer": "SmallClient_9"
+    },
+    {
+      "pid": 10,
+      "dest": 3,
+      "weight": 13,
+      "priority": 2,
+      "deadline": 5,
+      "customer": "SmallClient_10"
+    }
+  ]
+}

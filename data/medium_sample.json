@@ -1,0 +1,615 @@
+{
+  "points": [
+    {
+      "point_id": 0,
+      "x": 50.0,
+      "y": 50.0,
+      "name": "Central Logistics Depot",
+      "address": "0 Depot Ave"
+    },
+    {
+      "point_id": 1,
+      "x": 60.6,
+      "y": 52.99,
+      "name": "Customer Point 1",
+      "address": "Location #1, City Zone 2"
+    },
+    {
+      "point_id": 2,
+      "x": 37.93,
+      "y": 57.72,
+      "name": "Customer Point 2",
+      "address": "Location #2, City Zone 3"
+    },
+    {
+      "point_id": 3,
+      "x": 19.91,
+      "y": 79.19,
+      "name": "Customer Point 3",
+      "address": "Location #3, City Zone 4"
+    },
+    {
+      "point_id": 4,
+      "x": 39.53,
+      "y": 76.07,
+      "name": "Customer Point 4",
+      "address": "Location #4, City Zone 1"
+    },
+    {
+      "point_id": 5,
+      "x": 87.96,
+      "y": 32.69,
+      "name": "Customer Point 5",
+      "address": "Location #5, City Zone 2"
+    },
+    {
+      "point_id": 6,
+      "x": 94.3,
+      "y": 23.45,
+      "name": "Customer Point 6",
+      "address": "Location #6, City Zone 3"
+    },
+    {
+      "point_id": 7,
+      "x": 64.06,
+      "y": 87.11,
+      "name": "Customer Point 7",
+      "address": "Location #7, City Zone 4"
+    },
+    {
+      "point_id": 8,
+      "x": 14.84,
+      "y": 78.84,
+      "name": "Customer Point 8",
+      "address": "Location #8, City Zone 1"
+    },
+    {
+      "point_id": 9,
+      "x": 40.89,
+      "y": 10.88,
+      "name": "Customer Point 9",
+      "address": "Location #9, City Zone 2"
+    },
+    {
+      "point_id": 10,
+      "x": 67.93,
+      "y": 36.33,
+      "name": "Customer Point 10",
+      "address": "Location #10, City Zone 3"
+    },
+    {
+      "point_id": 11,
+      "x": 41.32,
+      "y": 77.15,
+      "name": "Customer Point 11",
+      "address": "Location #11, City Zone 4"
+    },
+    {
+      "point_id": 12,
+      "x": 77.01,
+      "y": 64.74,
+      "name": "Customer Point 12",
+      "address": "Location #12, City Zone 1"
+    },
+    {
+      "point_id": 13,
+      "x": 79.93,
+      "y": 58.5,
+      "name": "Customer Point 13",
+      "address": "Location #13, City Zone 2"
+    },
+    {
+      "point_id": 14,
+      "x": 46.48,
+      "y": 91.18,
+      "name": "Customer Point 14",
+      "address": "Location #14, City Zone 3"
+    },
+    {
+      "point_id": 15,
+      "x": 76.61,
+      "y": 33.24,
+      "name": "Customer Point 15",
+      "address": "Location #15, City Zone 4"
+    }
+  ],
+  "edges": [
+    {
+      "u": 0,
+      "v": 1,
+      "weight": 12.12
+    },
+    {
+      "u": 0,
+      "v": 2,
+      "weight": 17.11
+    },
+    {
+      "u": 0,
+      "v": 10,
+      "weight": 25.66
+    },
+    {
+      "u": 0,
+      "v": 4,
+      "weight": 31.36
+    },
+    {
+      "u": 0,
+      "v": 9,
+      "weight": 46.75
+    },
+    {
+      "u": 1,
+      "v": 10,
+      "weight": 22.53
+    },
+    {
+      "u": 1,
+      "v": 13,
+      "weight": 25.89
+    },
+    {
+      "u": 1,
+      "v": 12,
+      "weight": 21.49
+    },
+    {
+      "u": 1,
+      "v": 2,
+      "weight": 28.1
+    },
+    {
+      "u": 1,
+      "v": 5,
+      "weight": 42.5
+    },
+    {
+      "u": 1,
+      "v": 9,
+      "weight": 58.18
+    },
+    {
+      "u": 1,
+      "v": 15,
+      "weight": 27.68
+    },
+    {
+      "u": 2,
+      "v": 4,
+      "weight": 23.56
+    },
+    {
+      "u": 2,
+      "v": 11,
+      "weight": 21.98
+    },
+    {
+      "u": 2,
+      "v": 3,
+      "weight": 30.81
+    },
+    {
+      "u": 2,
+      "v": 8,
+      "weight": 36.73
+    },
+    {
+      "u": 3,
+      "v": 8,
+      "weight": 6.01
+    },
+    {
+      "u": 3,
+      "v": 4,
+      "weight": 24.82
+    },
+    {
+      "u": 3,
+      "v": 11,
+      "weight": 22.94
+    },
+    {
+      "u": 3,
+      "v": 14,
+      "weight": 37.03
+    },
+    {
+      "u": 4,
+      "v": 11,
+      "weight": 2.49
+    },
+    {
+      "u": 4,
+      "v": 14,
+      "weight": 19.24
+    },
+    {
+      "u": 4,
+      "v": 7,
+      "weight": 31.8
+    },
+    {
+      "u": 4,
+      "v": 8,
+      "weight": 30.9
+    },
+    {
+      "u": 5,
+      "v": 6,
+      "weight": 13.31
+    },
+    {
+      "u": 5,
+      "v": 15,
+      "weight": 13.15
+    },
+    {
+      "u": 5,
+      "v": 10,
+      "weight": 25.09
+    },
+    {
+      "u": 5,
+      "v": 13,
+      "weight": 31.3
+    },
+    {
+      "u": 6,
+      "v": 15,
+      "weight": 24.98
+    },
+    {
+      "u": 6,
+      "v": 10,
+      "weight": 34.89
+    },
+    {
+      "u": 6,
+      "v": 13,
+      "weight": 45.89
+    },
+    {
+      "u": 7,
+      "v": 14,
+      "weight": 21.68
+    },
+    {
+      "u": 7,
+      "v": 11,
+      "weight": 27.39
+    },
+    {
+      "u": 7,
+      "v": 12,
+      "weight": 28.24
+    },
+    {
+      "u": 8,
+      "v": 11,
+      "weight": 28.2
+    },
+    {
+      "u": 9,
+      "v": 10,
+      "weight": 45.83
+    },
+    {
+      "u": 9,
+      "v": 15,
+      "weight": 53.72
+    },
+    {
+      "u": 10,
+      "v": 15,
+      "weight": 11.82
+    },
+    {
+      "u": 10,
+      "v": 12,
+      "weight": 37.43
+    },
+    {
+      "u": 10,
+      "v": 13,
+      "weight": 31.72
+    },
+    {
+      "u": 11,
+      "v": 14,
+      "weight": 17.77
+    },
+    {
+      "u": 12,
+      "v": 13,
+      "weight": 7.56
+    },
+    {
+      "u": 13,
+      "v": 15,
+      "weight": 32.34
+    }
+  ],
+  "parcels": [
+    {
+      "pid": 1,
+      "dest": 11,
+      "weight": 16,
+      "priority": 6,
+      "deadline": 7,
+      "customer": "MedClient_1"
+    },
+    {
+      "pid": 2,
+      "dest": 2,
+      "weight": 8,
+      "priority": 6,
+      "deadline": 10,
+      "customer": "MedClient_2"
+    },
+    {
+      "pid": 3,
+      "dest": 5,
+      "weight": 8,
+      "priority": 4,
+      "deadline": 3,
+      "customer": "MedClient_3"
+    },
+    {
+      "pid": 4,
+      "dest": 8,
+      "weight": 14,
+      "priority": 10,
+      "deadline": 7,
+      "customer": "MedClient_4"
+    },
+    {
+      "pid": 5,
+      "dest": 9,
+      "weight": 10,
+      "priority": 3,
+      "deadline": 4,
+      "customer": "MedClient_5"
+    },
+    {
+      "pid": 6,
+      "dest": 12,
+      "weight": 12,
+      "priority": 7,
+      "deadline": 10,
+      "customer": "MedClient_6"
+    },
+    {
+      "pid": 7,
+      "dest": 4,
+      "weight": 21,
+      "priority": 7,
+      "deadline": 3,
+      "customer": "MedClient_7"
+    },
+    {
+      "pid": 8,
+      "dest": 12,
+      "weight": 17,
+      "priority": 10,
+      "deadline": 6,
+      "customer": "MedClient_8"
+    },
+    {
+      "pid": 9,
+      "dest": 1,
+      "weight": 2,
+      "priority": 9,
+      "deadline": 10,
+      "customer": "MedClient_9"
+    },
+    {
+      "pid": 10,
+      "dest": 4,
+      "weight": 22,
+      "priority": 7,
+      "deadline": 5,
+      "customer": "MedClient_10"
+    },
+    {
+      "pid": 11,
+      "dest": 13,
+      "weight": 19,
+      "priority": 6,
+      "deadline": 7,
+      "customer": "MedClient_11"
+    },
+    {
+      "pid": 12,
+      "dest": 14,
+      "weight": 13,
+      "priority": 4,
+      "deadline": 5,
+      "customer": "MedClient_12"
+    },
+    {
+      "pid": 13,
+      "dest": 15,
+      "weight": 16,
+      "priority": 10,
+      "deadline": 7,
+      "customer": "MedClient_13"
+    },
+    {
+      "pid": 14,
+      "dest": 11,
+      "weight": 14,
+      "priority": 3,
+      "deadline": 10,
+      "customer": "MedClient_14"
+    },
+    {
+      "pid": 15,
+      "dest": 14,
+      "weight": 10,
+      "priority": 4,
+      "deadline": 7,
+      "customer": "MedClient_15"
+    },
+    {
+      "pid": 16,
+      "dest": 14,
+      "weight": 4,
+      "priority": 8,
+      "deadline": 1,
+      "customer": "MedClient_16"
+    },
+    {
+      "pid": 17,
+      "dest": 6,
+      "weight": 4,
+      "priority": 5,
+      "deadline": 8,
+      "customer": "MedClient_17"
+    },
+    {
+      "pid": 18,
+      "dest": 9,
+      "weight": 21,
+      "priority": 7,
+      "deadline": 3,
+      "customer": "MedClient_18"
+    },
+    {
+      "pid": 19,
+      "dest": 1,
+      "weight": 18,
+      "priority": 10,
+      "deadline": 7,
+      "customer": "MedClient_19"
+    },
+    {
+      "pid": 20,
+      "dest": 4,
+      "weight": 22,
+      "priority": 8,
+      "deadline": 2,
+      "customer": "MedClient_20"
+    },
+    {
+      "pid": 21,
+      "dest": 11,
+      "weight": 9,
+      "priority": 5,
+      "deadline": 1,
+      "customer": "MedClient_21"
+    },
+    {
+      "pid": 22,
+      "dest": 8,
+      "weight": 8,
+      "priority": 6,
+      "deadline": 9,
+      "customer": "MedClient_22"
+    },
+    {
+      "pid": 23,
+      "dest": 6,
+      "weight": 10,
+      "priority": 10,
+      "deadline": 2,
+      "customer": "MedClient_23"
+    },
+    {
+      "pid": 24,
+      "dest": 11,
+      "weight": 6,
+      "priority": 9,
+      "deadline": 10,
+      "customer": "MedClient_24"
+    },
+    {
+      "pid": 25,
+      "dest": 11,
+      "weight": 22,
+      "priority": 1,
+      "deadline": 9,
+      "customer": "MedClient_25"
+    },
+    {
+      "pid": 26,
+      "dest": 8,
+      "weight": 11,
+      "priority": 1,
+      "deadline": 3,
+      "customer": "MedClient_26"
+    },
+    {
+      "pid": 27,
+      "dest": 3,
+      "weight": 16,
+      "priority": 2,
+      "deadline": 10,
+      "customer": "MedClient_27"
+    },
+    {
+      "pid": 28,
+      "dest": 8,
+      "weight": 16,
+      "priority": 1,
+      "deadline": 3,
+      "customer": "MedClient_28"
+    },
+    {
+      "pid": 29,
+      "dest": 13,
+      "weight": 8,
+      "priority": 3,
+      "deadline": 4,
+      "customer": "MedClient_29"
+    },
+    {
+      "pid": 30,
+      "dest": 13,
+      "weight": 9,
+      "priority": 1,
+      "deadline": 8,
+      "customer": "MedClient_30"
+    },
+    {
+      "pid": 31,
+      "dest": 8,
+      "weight": 14,
+      "priority": 5,
+      "deadline": 6,
+      "customer": "MedClient_31"
+    },
+    {
+      "pid": 32,
+      "dest": 1,
+      "weight": 15,
+      "priority": 6,
+      "deadline": 2,
+      "customer": "MedClient_32"
+    },
+    {
+      "pid": 33,
+      "dest": 13,
+      "weight": 7,
+      "priority": 2,
+      "deadline": 1,
+      "customer": "MedClient_33"
+    },
+    {
+      "pid": 34,
+      "dest": 15,
+      "weight": 11,
+      "priority": 4,
+      "deadline": 3,
+      "customer": "MedClient_34"
+    },
+    {
+      "pid": 35,
+      "dest": 11,
+      "weight": 8,
+      "priority": 2,
+      "deadline": 2,
+      "customer": "MedClient_35"
+    }
+  ]
+}

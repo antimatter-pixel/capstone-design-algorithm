@@ -1,0 +1,7 @@
+Point_ID,X_Coord,Y_Coord,Location_Name,Address
+0,50.0,50.0,Central Logistics Depot,0 Depot Ave
+1,62.55,7.25,Customer Point 1,"Location #1, City Zone 2"
+2,29.75,25.09,Customer Point 2,"Location #2, City Zone 3"
+3,71.28,65.9,Customer Point 3,"Location #3, City Zone 4"
+4,85.3,12.82,Customer Point 4,"Location #4, City Zone 1"
+5,42.97,7.68,Customer Point 5,"Location #5, City Zone 2"
